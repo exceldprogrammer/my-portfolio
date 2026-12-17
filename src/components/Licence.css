@@ -1,0 +1,253 @@
+.licence {
+  position: relative;
+  background: var(--paper);
+  color: var(--paper-text);
+  clip-path: polygon(0 48px, 100% 0, 100% calc(100% - 48px), 0 100%);
+  margin: -48px 0;
+  padding-top: calc(var(--section-y) + 48px);
+  padding-bottom: calc(var(--section-y) + 48px);
+  background-image: repeating-linear-gradient(-12deg, transparent 0 22px, rgba(255, 122, 26, 0.07) 22px 24px);
+}
+[data-mode='plain'] .licence {
+  clip-path: none;
+  margin: 0;
+  background-image: none;
+}
+.eyebrow--paper {
+  color: var(--vermilion-ink);
+}
+.licence__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 64px;
+  align-items: center;
+}
+
+/* The card is a real button so it flips with keyboard too. */
+.licence__card {
+  position: relative;
+  flex: 0 1 460px;
+  min-width: min(300px, 100%);
+  aspect-ratio: 1.55;
+  min-height: 300px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  color: var(--text);
+  cursor: pointer;
+  transform: rotate(-2deg);
+  transition: transform 0.3s;
+}
+.licence__card:hover {
+  transform: rotate(0deg) translateY(-6px);
+}
+.licence__face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 28px;
+  border-radius: 14px;
+  background: var(--ink-2);
+  border: 3px solid var(--ink);
+  box-shadow: 10px 10px 0 var(--orange), 10px 10px 0 3px var(--ink);
+  transition: transform 0.18s ease-in;
+}
+.licence__card.is-turning .licence__face {
+  transform: scaleX(0);
+}
+.licence__top {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--orange);
+}
+.licence__body {
+  display: flex;
+  gap: 22px;
+  margin-top: 20px;
+  flex: 1;
+}
+.licence__photo {
+  width: 112px;
+  height: 140px;
+  flex: none;
+  object-fit: cover;
+  border: 1px solid var(--line-2);
+}
+.licence__photo--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #2a2622;
+  font-size: 12px;
+  color: var(--text-4);
+}
+.licence__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+.licence__field {
+  display: flex;
+  flex-direction: column;
+}
+.licence__key {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-4);
+}
+.licence__val--big {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.licence__val--accent {
+  color: var(--nen);
+}
+.licence__foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-4);
+}
+.licence__stamp {
+  padding: 5px 12px;
+  border: 3px solid var(--vermilion);
+  color: var(--vermilion);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transform: rotate(-8deg);
+}
+[data-revealed] .licence__stamp {
+  animation: licence-stamp 0.5s 0.4s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+@keyframes licence-stamp {
+  from {
+    transform: scale(1.8) rotate(-14deg);
+    opacity: 0;
+  }
+}
+.licence__back-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--text-2);
+}
+.licence__back-kanji {
+  font-family: var(--font-brush);
+  font-size: 72px;
+  color: var(--vermilion);
+}
+.licence__barcode {
+  height: 36px;
+  background: repeating-linear-gradient(90deg, var(--text) 0 2px, transparent 2px 5px, var(--text) 5px 6px, transparent 6px 9px);
+  opacity: 0.6;
+}
+.licence__about {
+  flex: 1 1 380px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: center;
+}
+.licence__badge {
+  position: absolute;
+  top: -26px;
+  right: -18px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  border: 3px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  transform: rotate(12deg);
+  font-family: var(--font-title);
+  line-height: 1;
+}
+.licence__badge small {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+}
+.licence__badge strong {
+  font-weight: 400;
+  font-size: 26px;
+}
+[data-mode='plain'] .licence__badge {
+  display: none;
+}
+.licence__about p {
+  flex: 1 1 240px;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--paper-muted);
+}
+.hexchart {
+  width: 320px;
+  max-width: 100%;
+  flex: none;
+}
+.hexchart__ring {
+  fill: none;
+  stroke: #c9bda6;
+  stroke-width: 1.2;
+}
+.hexchart__spoke {
+  stroke: #d8cdb8;
+  stroke-width: 1;
+}
+.hexchart__shape {
+  fill: rgba(255, 122, 26, 0.3);
+  stroke: var(--orange-deep);
+  stroke-width: 2.5;
+}
+.hexchart__label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  fill: var(--paper-text);
+}
+[data-mode='plain'] .licence__card {
+  transform: none;
+}
+@media (max-width: 480px) {
+  .licence__card {
+    aspect-ratio: auto;
+    min-height: 360px;
+  }
+  .licence__photo {
+    width: 84px;
+    height: 108px;
+  }
+}
+@media (max-width: 520px) {
+  .licence__badge {
+    right: -6px;
+    width: 72px;
+    height: 72px;
+  }
+}

@@ -1,0 +1,111 @@
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--ink);
+  cursor: pointer;
+}
+.intro__lines {
+  position: absolute;
+  inset: -50%;
+  background: repeating-conic-gradient(from 0deg at 50% 50%, var(--orange) 0 1.6deg, transparent 1.6deg 6deg);
+  -webkit-mask-image: radial-gradient(circle, transparent 0 18%, #000 55%);
+  mask-image: radial-gradient(circle, transparent 0 18%, #000 55%);
+  animation: intro-lines 0.24s steps(2) infinite, intro-burst 0.5s cubic-bezier(0.2, 1, 0.3, 1) both;
+}
+@keyframes intro-lines {
+  50% { transform: rotate(2deg); }
+}
+@keyframes intro-burst {
+  from { scale: 2.5; opacity: 0; }
+}
+/* Impact frame: two hard-cut frames of inverted colour. */
+.intro__impact {
+  position: absolute;
+  inset: 0;
+  background: var(--paper);
+  mix-blend-mode: difference;
+  opacity: 0;
+  animation: intro-impact 0.3s steps(1) 0.45s;
+}
+@keyframes intro-impact {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  75% { opacity: 1; }
+}
+.intro__card {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 28px 48px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 4px solid var(--ink);
+  box-shadow: 12px 12px 0 var(--orange);
+  transform: rotate(-3deg);
+  animation: intro-slam 0.35s cubic-bezier(0.2, 1.6, 0.4, 1) 0.55s both;
+}
+@keyframes intro-slam {
+  from { transform: rotate(-3deg) scale(3); opacity: 0; }
+}
+.intro__ep {
+  font-family: var(--font-title);
+  font-size: 22px;
+  color: var(--orange-deep);
+}
+.intro__name {
+  font-family: var(--font-title);
+  font-size: clamp(64px, 14vw, 150px);
+  line-height: 0.9;
+}
+.intro__sub {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+.intro__slash {
+  position: absolute;
+  left: -10%;
+  width: 120%;
+  height: 50%;
+  background: var(--orange);
+  transform: skewY(-8deg) translateX(-110%);
+  transition: transform 0.45s cubic-bezier(0.7, 0, 0.2, 1);
+}
+.intro__slash--a {
+  top: -6%;
+}
+.intro__slash--b {
+  bottom: -6%;
+  background: var(--ink);
+  border-top: 4px solid var(--orange);
+  transform: skewY(-8deg) translateX(110%);
+}
+.intro--exit .intro__slash {
+  transform: skewY(-8deg) translateX(0);
+}
+.intro--exit .intro__card,
+.intro--exit .intro__lines {
+  opacity: 0;
+  transition: opacity 0.2s 0.25s;
+}
+.intro--exit {
+  background: transparent;
+  transition: background 0s 0.45s;
+}
+.intro__skip {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}

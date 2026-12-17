@@ -1,0 +1,42 @@
+:root {
+  --ink: #0e0d0c;
+  --ink-2: #15130f;
+  --ink-3: #1c1a17;
+  --line: #2a2622;
+  --line-2: #5a534a;
+  --paper: #efe6d2;
+  --paper-text: #1a1714;
+  --paper-muted: #3a342c;
+  --paper-faint: #5a534a;
+  --text: #efe6d2;
+  --text-2: #cfc5b2;
+  --text-3: #a89f90;
+  --text-4: #9c9384;
+  --vermilion: #d23a22;
+  --vermilion-deep: #b02e19;
+  --vermilion-ink: #a32a16;
+  --aura: #2bd4c4;
+  --aura-deep: #139e91;
+  --wood: #6b4a2b;
+  --orange: #ff7a1a;
+  --orange-deep: #c2410c;
+  --orange-glow: #ffb347;
+  --chakra: #3da9fc;
+  --nen: #b6ff5c;
+
+  --font-brush: 'Yuji Boku', 'Hiragino Mincho ProN', serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-title: 'Dela Gothic One', 'Hiragino Sans', Impact, sans-serif;
+  --font-head: var(--font-title);
+
+  --gutter: clamp(20px, 5vw, 72px);
+  --section-y: clamp(72px, 10vw, 120px);
+  --max: 1280px;
+}
+
+/* Plain mode: for recruiters who just want the facts. */
+:root[data-mode='plain'] {
+  --font-head: var(--font-body);
+  --font-title: var(--font-body);
+}

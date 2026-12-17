@@ -1,0 +1,80 @@
+.scrolls {
+  background-color: #16110d;
+  background-image: repeating-linear-gradient(180deg, transparent 0 34px, rgba(255, 122, 26, 0.06) 34px 36px, transparent 36px 61px, rgba(255, 122, 26, 0.1) 61px 62px);
+  border-top: 3px solid var(--orange);
+}
+[data-mode='plain'] .scrolls {
+  background-image: none;
+}
+.scrolls__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.scroll {
+  position: relative;
+  padding: 24px;
+  background: var(--paper);
+  color: var(--paper-text);
+  border: 3px solid var(--ink);
+  border-top: 12px solid var(--wood);
+  border-bottom: 12px solid var(--wood);
+  box-shadow: 8px 8px 0 var(--orange-deep);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.scroll:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 11px 11px 0 var(--orange);
+}
+.scroll::before,
+.scroll::after {
+  content: '';
+  position: absolute;
+  left: -6px;
+  right: -6px;
+  height: 6px;
+  background: #4a321c;
+  border-radius: 3px;
+}
+.scroll::before {
+  top: -13px;
+}
+.scroll::after {
+  bottom: -13px;
+}
+[data-mode='plain'] .scroll {
+  border-width: 0;
+  border-top: 4px solid var(--vermilion);
+}
+[data-mode='plain'] .scroll::before,
+[data-mode='plain'] .scroll::after {
+  display: none;
+}
+.scroll__kanji {
+  display: block;
+  font-family: var(--font-title);
+  font-size: 34px;
+  line-height: 1.2;
+  color: var(--orange-deep);
+}
+.scroll__name {
+  margin: 6px 0 10px;
+  font-family: var(--font-title);
+  font-weight: 400;
+  font-size: 22px;
+}
+.scroll__tools {
+  margin: 0 0 14px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--paper-faint);
+}
+.scroll__proof {
+  margin: 0;
+  font-size: 15px;
+  color: var(--paper-muted);
+}
