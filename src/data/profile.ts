@@ -128,7 +128,7 @@ export const missions: Mission[] = [
       'An online shirt store for Covenant University students, with Paystack payments, an admin panel and locked-down security headers.',
     stack: ['React', 'Express', 'Postgres', 'Paystack', 'Vercel', 'Render'],
     links: [
-      { label: 'Visit store', href: '[COLLARED_URL]' },
+      { label: 'Visit store', href: 'https://collared-rho.vercel.app/' },
       { label: 'Code', href: 'https://github.com/exceldprogrammer/collared' },
     ],
     report: {
