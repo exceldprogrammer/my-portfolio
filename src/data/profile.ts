@@ -127,7 +127,7 @@ export const missions: Mission[] = [
     summary:
       'A voice assistant that lives on your own computer. Say "Hi Jarvis" and it talks back, opens apps, controls the mouse and remembers what matters, with the AI running locally.',
     stack: ['Python', 'Ollama', 'Qwen', 'sherpa-onnx', 'Piper', 'openWakeWord'],
-    links: [], // the repo is private; add a Code link here if it goes public
+    links: [{ label: 'Code', href: 'https://github.com/exceldprogrammer/jarvis' }],
     report: {
       objective:
         'A personal assistant you can speak to like a friend, without sending your conversations to the cloud.',
