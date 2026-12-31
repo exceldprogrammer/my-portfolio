@@ -190,16 +190,19 @@ export const missions: Mission[] = [
     title: 'Student records',
     status: 'Complete',
     summary:
-      'The same record system built twice, in Python and in Java, to compare how each language handles data and structure.',
-    stack: ['Python', 'Java', 'OOP'],
-    links: [{ label: 'Repos', href: 'https://github.com/exceldprogrammer?tab=repositories' }],
+      'A Java web app for managing student records, with admin, teacher and student logins, plus a small Python and SQLite version.',
+    stack: ['Java', 'Spring Boot', 'Postgres', 'Python', 'SQLite'],
+    links: [
+      { label: 'Java code', href: 'https://github.com/exceldprogrammer/student-record-management-system-using-java-' },
+      { label: 'Python code', href: 'https://github.com/exceldprogrammer/student-record-management-system-in-python' },
+    ],
     report: {
-      objective: 'Learn two languages properly by solving the same problem in both.',
+      objective: 'Coursework: build a system that stores and manages student records.',
       approach: [
-        'Same feature list in each: add, search, update and report on students.',
-        'Compared classes, typing and file handling side by side.',
+        'The Java version is a Spring Boot and Postgres web app covering courses, enrolment, attendance and grades, with separate admin, teacher and student access.',
+        'The Python version is a short script that adds, lists, updates and deletes students in a SQLite database.',
       ],
-      outcome: 'A clear sense of when each language fits.',
+      outcome: 'Both versions are complete. Built with AI coding tools.',
     },
   },
 ]
