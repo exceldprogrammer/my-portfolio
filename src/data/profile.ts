@@ -92,7 +92,6 @@ export const missions: Mission[] = [
         'An AI step that breaks a goal into daily tasks, with a streak to reward consistency.',
         'React + TypeScript frontend, installable as a PWA so it lives on the home screen.',
       ],
-      hardestPart: '[What was hardest to get right, and how you solved it.]',
       outcome: 'Still being built. The code is on GitHub, and the backend tests run on every push to main.',
     },
   },
@@ -113,7 +112,8 @@ export const missions: Mission[] = [
         'Meal plans built from a calorie target and a daily budget in naira, with reminders and streaks to keep people consistent.',
         'A React web app that adapts to phone, tablet and desktop, backed by its own API and a Supabase database.',
       ],
-      hardestPart: '[What was hardest to get right, and how you solved it.]',
+      hardestPart:
+        'Still ahead: adding AI photo meal logging, which I have not built before, and getting the app its own domain.',
       outcome:
         'The demo is live and the full version is still being built. Workout plans and AI meal logging by photo are planned.',
     },
@@ -158,8 +158,8 @@ export const missions: Mission[] = [
         'Paystack checkout with a verified webhook to confirm each payment.',
         'React client on Vercel, admin panel for orders and stock, strict security headers.',
       ],
-      hardestPart: '[What was hardest to get right, and how you solved it.]',
-      outcome: '[Orders taken, or what you learned running it.]',
+      hardestPart: 'Integrating Paystack. It was my first time adding a payment provider to a site.',
+      outcome: 'The store is live, with bank transfer and Paystack payments both built in.',
     },
   },
   {
@@ -190,17 +190,19 @@ export const missions: Mission[] = [
     title: 'Student records',
     status: 'Complete',
     summary:
-      'The same record system built twice, in Python and in Java, to compare how each language handles data and structure.',
-    stack: ['Python', 'Java', 'OOP'],
-    links: [{ label: 'Repos', href: 'https://github.com/exceldprogrammer?tab=repositories' }],
+      'A Java web app for managing student records, with admin, teacher and student logins, plus a small Python and SQLite version.',
+    stack: ['Java', 'Spring Boot', 'Postgres', 'Python', 'SQLite'],
+    links: [
+      { label: 'Java code', href: 'https://github.com/exceldprogrammer/student-record-management-system-using-java-' },
+      { label: 'Python code', href: 'https://github.com/exceldprogrammer/student-record-management-system-in-python' },
+    ],
     report: {
-      objective: 'Learn two languages properly by solving the same problem in both.',
+      objective: 'Coursework: build a system that stores and manages student records.',
       approach: [
-        'Same feature list in each: add, search, update and report on students.',
-        'Compared classes, typing and file handling side by side.',
+        'The Java version is a Spring Boot and Postgres web app covering courses, enrolment, attendance and grades, with separate admin, teacher and student access.',
+        'The Python version is a short script that adds, lists, updates and deletes students in a SQLite database.',
       ],
-      hardestPart: '[What surprised you about one language versus the other.]',
-      outcome: 'A clear sense of when each language fits.',
+      outcome: 'Both versions are complete. Built with AI coding tools.',
     },
   },
 ]
