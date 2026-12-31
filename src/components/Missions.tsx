@@ -119,8 +119,12 @@ function MissionReport({ mission, onClose }: { mission: Mission | null; onClose:
                 ))}
               </ul>
             </dd>
-            <dt>Hardest part</dt>
-            <dd>{mission.report.hardestPart}</dd>
+            {mission.report.hardestPart && (
+              <>
+                <dt>Hardest part</dt>
+                <dd>{mission.report.hardestPart}</dd>
+              </>
+            )}
             <dt>Outcome</dt>
             <dd>{mission.report.outcome}</dd>
             <dt>Built with</dt>

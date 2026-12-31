@@ -14,7 +14,7 @@ export interface Mission {
   report: {
     objective: string
     approach: string[]
-    hardestPart: string
+    hardestPart?: string
     outcome: string
   }
 }
@@ -120,6 +120,27 @@ export const missions: Mission[] = [
     },
   },
   {
+    id: 'jarvis',
+    rank: 'S',
+    title: 'Jarvis',
+    status: 'Version 4 · Desktop',
+    summary:
+      'A voice assistant that lives on your own computer. Say "Hi Jarvis" and it talks back, opens apps, controls the mouse and remembers what matters, with the AI running locally.',
+    stack: ['Python', 'Ollama', 'Qwen', 'sherpa-onnx', 'Piper', 'openWakeWord'],
+    links: [], // the repo is private; add a Code link here if it goes public
+    report: {
+      objective:
+        'A personal assistant you can speak to like a friend, without sending your conversations to the cloud.',
+      approach: [
+        'Wake word, speech recognition, language model and voice all run on the computer, so it works offline after setup.',
+        'It keeps a memory in plain text files, starts conversations itself and watches for things like a low battery or news you care about.',
+        'It writes and tests its own Python skills, and asks before deleting files or running code that touches files or the network.',
+      ],
+      outcome:
+        'Version 4 is built, with setup scripts for Windows, Mac and Linux and an automated test suite.',
+    },
+  },
+  {
     id: 'collared',
     rank: 'A',
     title: 'Collared',
@@ -140,6 +161,28 @@ export const missions: Mission[] = [
       ],
       hardestPart: '[What was hardest to get right, and how you solved it.]',
       outcome: '[Orders taken, or what you learned running it.]',
+    },
+  },
+  {
+    id: 'bible-365',
+    rank: 'A',
+    title: 'Bible 365',
+    status: 'Live · Vercel',
+    summary:
+      'Finish the Bible in 2027, a few chapters a day. It builds a balanced daily reading plan, reminds you at the times you choose and keeps your streak.',
+    stack: ['Preact', 'TypeScript', 'Supabase', 'Postgres', 'Web Push', 'PWA'],
+    links: [
+      { label: 'Live site', href: 'https://bible-365-ashen.vercel.app/' },
+      { label: 'Code', href: 'https://github.com/exceldprogrammer/Bible-365' },
+    ],
+    report: {
+      objective: 'Make reading the whole Bible in a year feel manageable, and help people keep going.',
+      approach: [
+        'A planner that mixes Old Testament, New Testament and a Psalm or Proverb from Monday to Saturday, balancing days by word count.',
+        "Push reminders scheduled inside Postgres in each person's own time zone, which stop once the day's reading is done.",
+        'Google sign-in and row-level security through Supabase, plus an admin page, in an app you can add to your home screen.',
+      ],
+      outcome: 'Live on Vercel, with the King James and World English versions built in.',
     },
   },
   {
