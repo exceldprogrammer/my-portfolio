@@ -92,7 +92,6 @@ export const missions: Mission[] = [
         'An AI step that breaks a goal into daily tasks, with a streak to reward consistency.',
         'React + TypeScript frontend, installable as a PWA so it lives on the home screen.',
       ],
-      hardestPart: '[What was hardest to get right, and how you solved it.]',
       outcome: 'Still being built. The code is on GitHub, and the backend tests run on every push to main.',
     },
   },
@@ -113,7 +112,8 @@ export const missions: Mission[] = [
         'Meal plans built from a calorie target and a daily budget in naira, with reminders and streaks to keep people consistent.',
         'A React web app that adapts to phone, tablet and desktop, backed by its own API and a Supabase database.',
       ],
-      hardestPart: '[What was hardest to get right, and how you solved it.]',
+      hardestPart:
+        'Still ahead: adding AI photo meal logging, which I have not built before, and getting the app its own domain.',
       outcome:
         'The demo is live and the full version is still being built. Workout plans and AI meal logging by photo are planned.',
     },
@@ -158,8 +158,8 @@ export const missions: Mission[] = [
         'Paystack checkout with a verified webhook to confirm each payment.',
         'React client on Vercel, admin panel for orders and stock, strict security headers.',
       ],
-      hardestPart: '[What was hardest to get right, and how you solved it.]',
-      outcome: '[Orders taken, or what you learned running it.]',
+      hardestPart: 'Integrating Paystack. It was my first time adding a payment provider to a site.',
+      outcome: 'The store is live, with bank transfer and Paystack payments both built in.',
     },
   },
   {
@@ -199,7 +199,6 @@ export const missions: Mission[] = [
         'Same feature list in each: add, search, update and report on students.',
         'Compared classes, typing and file handling side by side.',
       ],
-      hardestPart: '[What surprised you about one language versus the other.]',
       outcome: 'A clear sense of when each language fits.',
     },
   },
