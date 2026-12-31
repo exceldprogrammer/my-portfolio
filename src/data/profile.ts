@@ -77,46 +77,45 @@ export const missions: Mission[] = [
     id: 'planx',
     rank: 'S',
     title: 'planx',
-    status: 'Live · Render',
+    status: 'In development',
     summary:
       'Tell it what you want from the year; AI breaks it into a small plan for each day, and a streak keeps you going. Installable as a phone app.',
     stack: ['FastAPI', 'React', 'TypeScript', 'Postgres', 'Docker', 'PWA'],
     links: [
-      { label: 'Live demo', href: '[PLANX_URL]' },
       { label: 'Code', href: 'https://github.com/exceldprogrammer/planx' },
     ],
     report: {
       objective:
         'Turn a vague yearly goal into something you can act on today, and keep people coming back.',
       approach: [
-        'FastAPI backend with Postgres and Alembic migrations, shipped in Docker on Render.',
+        'FastAPI backend with Postgres and Alembic migrations, packaged in Docker.',
         'An AI step that breaks a goal into daily tasks, with a streak to reward consistency.',
         'React + TypeScript frontend, installable as a PWA so it lives on the home screen.',
       ],
       hardestPart: '[What was hardest to get right, and how you solved it.]',
-      outcome: '[Who uses it, or what you learned shipping it.]',
+      outcome: 'Still being built. The code is on GitHub, and the backend tests run on every push to main.',
     },
   },
   {
     id: 'shed',
     rank: 'S',
     title: 'Shed',
-    status: 'Live demo · Render',
+    status: 'In development · Demo live',
     summary:
-      'A weight-loss app that works with any cuisine. Log meals by photo or text with AI, follow rule-based workout plans and keep your streak alive.',
-    stack: ['React 19', 'Node API', 'Supabase', 'AI vision', 'Render'],
+      'A weight-loss app that works with any cuisine. Log meals, get a meal plan that fits your calories and budget, and keep your streak alive.',
+    stack: ['React 19', 'Node API', 'Supabase', 'PWA', 'Render'],
     links: [{ label: 'Live demo', href: 'https://shed-api-r1i3.onrender.com/' }],
     report: {
       objective:
         'Help people lose weight without giving up the food they actually eat, whatever their cuisine.',
       approach: [
-        'Meal logging by photo or typed description, with AI working out what was eaten.',
-        'Rule-based workout plans and streaks that keep people consistent.',
+        'Food logging against a daily calorie target, with saved meals and your own foods.',
+        'Meal plans built from a calorie target and a daily budget in naira, with reminders and streaks to keep people consistent.',
         'A React web app that adapts to phone, tablet and desktop, backed by its own API and a Supabase database.',
       ],
       hardestPart: '[What was hardest to get right, and how you solved it.]',
       outcome:
-        'The December demo is live. Next up: an admin view of every account and plan, then the full v1 within six weeks. Offline sync, push notifications and a premium tier follow in v1.1.',
+        'The demo is live and the full version is still being built. Workout plans and AI meal logging by photo are planned.',
     },
   },
   {
@@ -226,7 +225,7 @@ export const techniques: Technique[] = [
     kanji: '風',
     name: 'Frontend',
     tools: ['React', 'TypeScript', 'Vite', 'Tailwind'],
-    proof: 'Two production React apps, one installable as a PWA.',
+    proof: 'The React apps behind Collared, planx and Shed.',
   },
   {
     kanji: '水',
@@ -238,7 +237,7 @@ export const techniques: Technique[] = [
     kanji: '雷',
     name: 'Ship it',
     tools: ['Docker', 'Render', 'Vercel', 'Neon'],
-    proof: 'Deployed and running, with health checks and env validation.',
+    proof: 'Collared and the Shed demo are deployed and running.',
   },
 ]
 
@@ -248,7 +247,7 @@ export const stages: Stage[] = [
   { when: 'Sep 2026', title: 'Graduated to React', desc: 'From plain JS pages to React apps with real state and routing.' },
   { when: 'Oct 2026', title: 'Two languages', desc: 'Student record systems in Java and Python.' },
   { when: 'Nov 2026', title: 'GDG AI track', desc: 'Machine learning foundations with Google Developer Groups.' },
-  { when: 'Dec 2026', title: 'Shipped', desc: 'planx, Collared and Shed go live.' },
+  { when: 'Dec 2026', title: 'Shipped', desc: 'Collared and the Shed demo go live. planx is in development.' },
 ]
 
 /** A link is real when it is set and not a [PLACEHOLDER]. */

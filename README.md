@@ -20,7 +20,7 @@ Everything a visitor reads is in **`src/data/profile.ts`**. Anything in `[BRACKE
 - `profile.formEndpoint` and `profile.formAccessKey`: the contact form posts to Web3Forms,
   which emails the inbox the key was created for. With no endpoint, Send opens the
   visitor's email app, addressed to `profile.email`.
-- `missions[].links`: replace `[PLANX_URL]` with your live link.
+- `missions[].links`: add a `Live demo` link to planx once it is online.
 - `missions[].report`: the "Read report" scroll for each project.
 
 ## What's in it
